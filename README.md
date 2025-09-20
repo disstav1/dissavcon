@@ -10,6 +10,12 @@ DissAV色情视频最新地址： [https://diss1.cc](https://www.diss1.cc)
 
 DissAV色情视频备用域名1：[https://diss2.cc](https://www.diss2.cc)
 
+DissAV色情视频最新地址： [https://diss4.cc](https://www.diss4.cc)
+
+DissAV色情视频备用域名1：[https://diss5.cc](https://www.diss5.cc)
+
+DissAV色情视频最新地址： [https://diss6.cc](https://www.diss6.cc)
+
 DissAV色情视频备用域名2：[https://khltv.cc](https://www.khltv.cc)
 
 
@@ -17,7 +23,7 @@ DissAV色情视频备用域名2：[https://khltv.cc](https://www.khltv.cc)
 
 
 DissAV色情视频最新地址发布页，请收藏下面的所有地址，避免迷路 <br />
-[https://dissav.xyz](https://www.dissav.xyz)<br />
+[https://dissav.xyz](https://www.dissjav.xyz)<br />
 
 DissAV色情视频永久地址（永久有效，谨防迷路，需翻墙）：<br/>
 [https://www.disstv.com](https://www.disstv.com) <br/>
